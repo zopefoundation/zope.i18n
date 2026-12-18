@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.i18n"
-version = "6.1"
+version = "6.2.dev0"
 description = "Zope Internationalization Support"
 license = "ZPL-2.1"
 classifiers = [
